@@ -198,6 +198,29 @@
   .partners p{max-width:38ch;margin:0 0 1.2rem}
   @media (max-width:860px){.about__grid,.partners{grid-template-columns:1fr}.about__fig{max-width:24rem}}
 
+  /* ------------------------------------------ 7b FEEDBACK DOS ATLETAS (flow) -- */
+  .fb{background:var(--petroleo);color:var(--sc-ink);padding:clamp(5rem,9vw,9rem) 0 clamp(4rem,7vw,7rem)}
+  .fb__eyebrow{margin:0 0 1rem;font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--sc-accent)}
+  .fb h2{margin:0;font-size:clamp(2.1rem,1.3rem + 3.4vw,4.2rem);line-height:1;letter-spacing:-.035em;font-weight:800;color:#fff;max-width:18ch;text-wrap:balance}
+  .fb__lede{margin:1.2rem 0 0;font-size:var(--sc-t-lg);line-height:1.5;color:var(--sc-ink-soft);max-width:40ch}
+  .fb__grid{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(2rem,6vw,6rem);align-items:start;margin-top:clamp(2.4rem,5vw,4rem)}
+  .fb__bars{list-style:none;margin:0;padding:0;display:grid;gap:1.15rem}
+  .fb__bars li{display:grid;grid-template-columns:minmax(0,13rem) 1fr 2.6rem;gap:1rem;align-items:center;font-size:.98rem;line-height:1.3}
+  .fb__bar{display:block;height:.7rem;border-radius:999px;background:rgba(255,255,255,.14);overflow:hidden}
+  .fb__bar i{display:block;height:100%;width:calc(var(--v) / 5 * 100%);border-radius:999px;background:var(--sc-accent)}
+  .fb__bars b{font-weight:800;color:#fff;text-align:right}
+  .fb__stats{display:grid;gap:1.6rem}
+  .fb__stat{border-top:2px solid rgba(255,255,255,.22);padding-top:1rem}
+  .fb__stat b{display:block;font-size:clamp(2.6rem,2rem + 2.4vw,4.2rem);line-height:1;letter-spacing:-.04em;font-weight:800;color:var(--sc-accent)}
+  .fb__stat span{display:block;margin-top:.5rem;color:var(--sc-ink-soft);font-size:.95rem;line-height:1.45;max-width:30ch}
+  .fb__quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.4rem,3vw,2.6rem);margin-top:clamp(3rem,6vw,5rem)}
+  .fb__quote{margin:0;border-top:2px solid rgba(255,255,255,.22);padding-top:1.2rem}
+  .fb__quote p{margin:0;font-size:clamp(1.1rem,1rem + .5vw,1.4rem);line-height:1.4;letter-spacing:-.015em;font-weight:600;color:#fff;text-wrap:pretty}
+  .fb__quote figcaption{margin-top:1rem;font-weight:800;color:var(--sc-accent);font-size:.95rem}
+  .fb__quote small{display:block;font-weight:500;color:var(--sc-ink-soft);margin-top:.15rem;font-size:.85rem}
+  .fb__note{margin:clamp(2rem,4vw,3rem) 0 0;font-size:.8rem;line-height:1.5;color:var(--sc-ink-soft);max-width:60ch}
+  @media (max-width:860px){.fb__grid,.fb__quotes{grid-template-columns:1fr}.fb__bars li{grid-template-columns:1fr 2.6rem;row-gap:.4rem}.fb__bars .fb__label{grid-column:1 / -1}}
+
   /* ------------------------------------------------ 8 FECHO / CONTATO -- */
   .end{position:relative;min-height:112svh;background:var(--areia);overflow:clip;padding:clamp(5rem,8vw,8rem) 0 0;display:flex;flex-direction:column}
   .end__plate{position:absolute;inset:0;z-index:0}
@@ -245,6 +268,7 @@
     <li><a href="#caminhos">Caminhos</a></li>
     <li><a href="#experience">MAR Experience</a></li>
     <li><a href="#sobre">Quem conduz</a></li>
+    <li><a href="#feedback">Feedback</a></li>
     <li><a href="#contato">Falar com a MAR</a></li>
   </ol>
 </nav>
@@ -423,6 +447,48 @@
         <p>Arenas, circuitos, federações, academias, hospedarias, cafés, marcas e empresas. A experiência é customizada para a identidade do parceiro.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- 7b · FEEDBACK DOS ATLETAS: dados da pesquisa pós-MAR Experience (6 respostas) -->
+<section class="fb" id="feedback" aria-labelledby="fb-t">
+  <div class="sc-wrap">
+    <div data-sc-in data-sc-stagger="90">
+      <p class="fb__eyebrow">Feedback da MAR Experience</p>
+      <h2 id="fb-t">O que os atletas sentiram depois da vivência.</h2>
+      <p class="fb__lede">Respostas de 6 atletas ao final da experiência. Notas de 1 a 5.</p>
+    </div>
+
+    <div class="fb__grid" data-sc-in data-sc-stagger="90">
+      <ul class="fb__bars">
+        <li><span class="fb__label">Mais focado(a)</span><span class="fb__bar"><i style="--v:4.17"></i></span><b>4,2</b></li>
+        <li><span class="fb__label">Mais calmo(a) e menos ansioso(a)</span><span class="fb__bar"><i style="--v:4.33"></i></span><b>4,3</b></li>
+        <li><span class="fb__label">Corpo mais solto e preparado</span><span class="fb__bar"><i style="--v:4.5"></i></span><b>4,5</b></li>
+        <li><span class="fb__label">Mais conectado(a) com a dupla</span><span class="fb__bar"><i style="--v:4.67"></i></span><b>4,7</b></li>
+        <li><span class="fb__label">Mais confiante</span><span class="fb__bar"><i style="--v:4.5"></i></span><b>4,5</b></li>
+      </ul>
+      <div class="fb__stats">
+        <div class="fb__stat"><b>9,7</b><span>nota média, de 0 a 10, para recomendar a MAR Experience a outro atleta</span></div>
+        <div class="fb__stat"><b>6 de 6</b><span>atletas citaram a respiração entre os momentos de que mais gostaram</span></div>
+      </div>
+    </div>
+
+    <div class="fb__quotes" data-sc-in data-sc-stagger="110">
+      <figure class="fb__quote">
+        <p>“Estava nervoso pro torneio, mas o exercício de respiração me ajudou muito a me acalmar e seguir confiante.”</p>
+        <figcaption>Diego Nicolau<small>Atleta, masculino estreante</small></figcaption>
+      </figure>
+      <figure class="fb__quote">
+        <p>“Foi muito legal aprender a respiração.”</p>
+        <figcaption>Matheus Formiga<small>Atleta, masculino estreante</small></figcaption>
+      </figure>
+      <figure class="fb__quote">
+        <p>“Muito bom! Pessoal muito bem-humorado e descontraído!”</p>
+        <figcaption>Atleta<small>Masculino iniciante</small></figcaption>
+      </figure>
+    </div>
+
+    <p class="fb__note">Pesquisa respondida de forma voluntária por 6 atletas após a vivência. Depoimentos publicados com a autorização de quem os escreveu.</p>
   </div>
 </section>
 
