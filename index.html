@@ -108,10 +108,6 @@
   /* ------------------------------------------- 2 PILOTO AUTOMATICO (pin) -- */
   .act-b{background:var(--petroleo-fundo)}
   .b__stage{background:var(--petroleo-fundo);display:grid;align-items:center}
-  .b__speed{position:absolute;inset:-20% -10%;pointer-events:none;opacity:max(0,calc(1 - var(--sc-p,0)*1.7));transform:translate3d(calc(var(--sc-p,0)*-26vw),0,0);background:
-      repeating-linear-gradient(0deg,transparent 0 31px,rgba(144,224,239,.10) 31px 32px),
-      repeating-linear-gradient(0deg,transparent 0 77px,rgba(144,224,239,.14) 77px 78px);
-      -webkit-mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent);mask-image:linear-gradient(90deg,transparent,#000 30%,#000 70%,transparent)}
   .b__line{position:absolute;left:var(--sc-gutter);right:var(--sc-gutter);top:50%;translate:0 -50%;margin:0;max-width:20ch;font-size:clamp(2.2rem,1.2rem + 4.4vw,5.2rem);line-height:1.02;letter-spacing:-.035em;font-weight:700;color:var(--sc-ink);text-wrap:balance}
   .b__line--soft{color:var(--sc-ink-soft);font-weight:600;max-width:24ch}
   .b__line--you{color:var(--sc-accent)}
@@ -304,7 +300,6 @@
 <!-- 3 · PILOTO AUTOMÁTICO: pin tipográfico -->
 <section class="act-b" id="piloto" data-sc-act="pin" data-sc-span="2.5" aria-label="Manifesto">
   <div data-sc-stage class="b__stage">
-    <div class="b__speed" aria-hidden="true"></div>
     <p class="b__line" data-sc-cue="0 0.30 0">Vivemos correndo antes de sentir.</p>
     <p class="b__line b__line--soft" data-sc-cue="0.26 0.58">Mas o corpo não mente.</p>
     <p class="b__line b__line--soft" data-sc-cue="0.52 0.82">Ele guarda histórias, emoções, tensões e possibilidades.</p>
