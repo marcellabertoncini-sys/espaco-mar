@@ -92,7 +92,7 @@
   .hero__copy{position:absolute;z-index:3;left:var(--sc-gutter);top:clamp(7.2rem,19svh,11rem);max-width:min(40rem,88vw);color:#fff;transform:translate3d(0,calc(var(--hp)*-12svh),0);opacity:calc(1.1 - var(--hp)*1.25);will-change:transform,opacity}
   .hero__copy h1{font-size:clamp(2.9rem,1.7rem + 5.6vw,6.2rem);line-height:.96;letter-spacing:-.04em;font-weight:800;margin:0;text-wrap:balance}
   .hero__copy p{margin:1.4rem 0 0;font-size:var(--sc-t-lg);line-height:1.45;max-width:30ch;color:#E7F7FB;text-shadow:0 1px 12px rgba(5,30,38,.4)}
-  .hero__actions{display:flex;flex-wrap:wrap;align-items:center;gap:1.4rem;margin-top:2.2rem}
+  .hero__actions{display:flex;flex-wrap:wrap;align-items:center;gap:1.4rem;margin:0 0 1.4rem}
   .hero__actions .tlink{color:#fff;border-color:#fff}
   .wave{position:absolute;left:-14%;width:128%;bottom:0;display:block;max-width:none;pointer-events:none;will-change:transform;transform:translate3d(calc(var(--hp)*var(--sx)*1vw + var(--mx)*var(--mp)*1px),calc((var(--y0) - var(--hp)*var(--k))*1%),0)}
   .wave--far{height:72svh;z-index:2;--y0:76;--k:62;--sx:-4;--mp:6;fill:rgba(0,180,216,.55)}
@@ -271,11 +271,11 @@
     <div class="hero__scrim" aria-hidden="true"></div>
     <svg class="wave wave--far" viewBox="0 0 1600 600" preserveAspectRatio="none" aria-hidden="true"><path d="M0 150 C 180 70, 360 210, 600 140 S 1040 60, 1260 150 S 1500 190, 1600 120 L1600 600 L0 600 Z"/></svg>
     <div class="hero__copy">
-      <h1>Movimento é terapia.</h1>
-      <p>psicologia, neurociência, yoga &amp; mindfulness para você habitar o próprio corpo.</p>
       <div class="hero__actions">
         <a class="tlink" href="#caminhos">Ver experiências</a>
       </div>
+      <h1>Movimento é terapia.</h1>
+      <p>psicologia, neurociência, yoga &amp; mindfulness para você habitar o próprio corpo.</p>
     </div>
     <svg class="wave wave--mid" viewBox="0 0 1600 600" preserveAspectRatio="none" aria-hidden="true"><path d="M0 110 C 220 190, 420 40, 700 120 S 1120 200, 1340 100 S 1520 60, 1600 130 L1600 600 L0 600 Z"/></svg>
     <svg class="wave wave--front" viewBox="0 0 1600 600" preserveAspectRatio="none" aria-hidden="true"><path d="M0 130 C 160 60, 380 180, 640 110 S 1000 40, 1240 120 S 1480 170, 1600 100 L1600 600 L0 600 Z"/></svg>
