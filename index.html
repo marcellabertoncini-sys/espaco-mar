@@ -179,8 +179,8 @@
   @media (max-width:860px){.exp__grid{grid-template-columns:1fr}.exp__fig{max-width:26rem;aspect-ratio:4/5}.pillars li{grid-template-columns:1fr;gap:.2rem}}
 
   /* ---------------------------------------------------- 6 METODO (pin) -- */
-  .act-m{background:var(--petroleo)}
-  .m__stage{background:var(--petroleo);display:grid;align-items:center}
+  .act-m{background:var(--petroleo-fundo)}
+  .m__stage{background:var(--petroleo-fundo);display:grid;align-items:center}
   .m__row{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:clamp(1rem,4vw,4rem);padding:0 var(--sc-gutter)}
   .m__letter{font-size:clamp(12rem,32vw,30rem);line-height:.8;font-weight:800;letter-spacing:-.06em;color:var(--sc-accent);justify-self:center;opacity:.95}
   .m__text h2{margin:0;font-size:clamp(2.3rem,1.3rem + 3.6vw,4.6rem);line-height:1;letter-spacing:-.035em;font-weight:800;color:#fff}
@@ -244,10 +244,10 @@
   <button class="close-x" id="closeX" type="button">Fechar</button>
   <ol>
     <li><a href="#chegada">Chegada</a></li>
+    <li><a href="#metodo">Método</a></li>
     <li><a href="#respirar">Respirar</a></li>
     <li><a href="#caminhos">Caminhos</a></li>
     <li><a href="#experience">MAR Experience</a></li>
-    <li><a href="#metodo">Método</a></li>
     <li><a href="#sobre">Quem conduz</a></li>
     <li><a href="#contato">Falar com a MAR</a></li>
   </ol>
@@ -282,7 +282,26 @@
   </div>
 </section>
 
-<!-- 2 · PILOTO AUTOMÁTICO: pin tipográfico -->
+<!-- 2 · MÉTODO: pin com três estados (pilares M, A, R) -->
+<section class="act-m" id="metodo" data-sc-act="pin" data-sc-span="2.4" aria-label="Método MAR">
+  <div data-sc-stage class="m__stage">
+    <div class="m__row" data-sc-cue="0 0.34 0">
+      <div class="m__letter" aria-hidden="true">M</div>
+      <div class="m__text"><h2>Movimento. Perceba o corpo.</h2><p>Ele guarda tensões, emoções e informações valiosas. A transformação começa por ele.</p></div>
+    </div>
+    <div class="m__row" data-sc-cue="0.30 0.66">
+      <div class="m__letter" aria-hidden="true">A</div>
+      <div class="m__text"><h2>Autorregulação. Respire e regule.</h2><p>Respiração e atenção plena para acalmar o sistema nervoso nos momentos de pressão.</p></div>
+    </div>
+    <div class="m__row" data-sc-cue="0.62 0.98">
+      <div class="m__letter" aria-hidden="true">R</div>
+      <div class="m__text"><h2>Reconexão. Volte ao presente.</h2><p>Saia do piloto automático e volte a habitar o corpo, as emoções e a própria vida.</p></div>
+    </div>
+    <p class="m__foot">Yoga · Psicologia · Neurociência · Mindfulness</p>
+  </div>
+</section>
+
+<!-- 3 · PILOTO AUTOMÁTICO: pin tipográfico -->
 <section class="act-b" id="piloto" data-sc-act="pin" data-sc-span="2.5" aria-label="Manifesto">
   <div data-sc-stage class="b__stage">
     <div class="b__speed" aria-hidden="true"></div>
@@ -386,25 +405,6 @@
       </div>
     </div>
 
-  </div>
-</section>
-
-<!-- 6 · MÉTODO: pin com três estados -->
-<section class="act-m" id="metodo" data-sc-act="pin" data-sc-span="2.4" aria-label="Método MAR">
-  <div data-sc-stage class="m__stage">
-    <div class="m__row" data-sc-cue="0 0.34 0">
-      <div class="m__letter" aria-hidden="true">M</div>
-      <div class="m__text"><h2>Movimento. Perceba o corpo.</h2><p>Ele guarda tensões, emoções e informações valiosas. A transformação começa por ele.</p></div>
-    </div>
-    <div class="m__row" data-sc-cue="0.30 0.66">
-      <div class="m__letter" aria-hidden="true">A</div>
-      <div class="m__text"><h2>Autorregulação. Respire e regule.</h2><p>Respiração e atenção plena para acalmar o sistema nervoso nos momentos de pressão.</p></div>
-    </div>
-    <div class="m__row" data-sc-cue="0.62 0.98">
-      <div class="m__letter" aria-hidden="true">R</div>
-      <div class="m__text"><h2>Reconexão. Volte ao presente.</h2><p>Saia do piloto automático e volte a habitar o corpo, as emoções e a própria vida.</p></div>
-    </div>
-    <p class="m__foot">Yoga · Psicologia · Neurociência · Mindfulness</p>
   </div>
 </section>
 
