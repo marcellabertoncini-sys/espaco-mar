@@ -203,11 +203,13 @@
   .fb__eyebrow{margin:0 0 1rem;font-size:.78rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--sc-accent)}
   .fb h2{margin:0;font-size:clamp(2.1rem,1.3rem + 3.4vw,4.2rem);line-height:1;letter-spacing:-.035em;font-weight:800;color:#fff;max-width:18ch;text-wrap:balance}
   .fb__lede{margin:1.2rem 0 0;font-size:var(--sc-t-lg);line-height:1.5;color:var(--sc-ink-soft);max-width:40ch}
+  .fb__fig{margin:clamp(2.2rem,4vw,3.4rem) 0 0;border-radius:var(--sc-r-lg);overflow:hidden;aspect-ratio:16/7;box-shadow:0 30px 60px -30px rgba(5,30,38,.7)}
+  .fb__fig img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 70%}
   .fb__quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.4rem,3vw,2.6rem);margin-top:clamp(3rem,6vw,5rem)}
   .fb__quote{margin:0;border-top:2px solid rgba(255,255,255,.22);padding-top:1.2rem}
   .fb__quote p{margin:0;font-size:clamp(1.1rem,1rem + .5vw,1.4rem);line-height:1.4;letter-spacing:-.015em;font-weight:600;color:#fff;text-wrap:pretty}
   .fb__note{margin:clamp(2rem,4vw,3rem) 0 0;font-size:.8rem;line-height:1.5;color:var(--sc-ink-soft);max-width:60ch}
-  @media (max-width:860px){.fb__quotes{grid-template-columns:1fr}}
+  @media (max-width:860px){.fb__quotes{grid-template-columns:1fr}.fb__fig{aspect-ratio:4/3}}
 
   /* ------------------------------------------------ 8 FECHO / CONTATO -- */
   .end{position:relative;min-height:112svh;background:var(--areia);overflow:clip;padding:clamp(5rem,8vw,8rem) 0 0;display:flex;flex-direction:column}
@@ -445,6 +447,10 @@
       <p class="fb__eyebrow">Feedback da MAR Experience</p>
       <h2 id="fb-t">A respiração faz diferença em quadra.</h2>
     </div>
+
+    <figure class="fb__fig" data-sc-in>
+      <img src="assets/feedback-respiracao.jpg" alt="Marcella de costas, de frente para quatro atletas de olhos fechados, em pé na areia, durante o exercício de respiração" loading="lazy">
+    </figure>
 
     <div class="fb__quotes" data-sc-in data-sc-stagger="110">
       <figure class="fb__quote"><p>“As técnicas de respiração me ajudaram muito na hora do saque, que é onde eu mais fico nervosa. Eu focava, respirava e dava tudo certo.”</p></figure>
